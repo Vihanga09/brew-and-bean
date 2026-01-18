@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean - Artisan Coffee Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-coffee"></i>
+                <span>Brew & Bean</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#order" class="nav-link">Order Online</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Brew & Bean</h1>
+            <p class="hero-subtitle">Artisan coffee crafted with passion</p>
+            <button class="cta-button" onclick="scrollToMenu()">Explore Our Menu</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=400&fit=crop" alt="Coffee Shop Interior" class="fade-in">
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Espresso" class="menu-image">
+                    <h3>Espresso</h3>
+                    <p>Rich and bold single shot</p>
+                    <span class="price">$3.50</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop" alt="Cappuccino" class="menu-image">
+                    <h3>Cappuccino</h3>
+                    <p>Perfectly balanced with steamed milk</p>
+                    <span class="price">$4.50</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop" alt="Latte" class="menu-image">
+                    <h3>Latte</h3>
+                    <p>Smooth and creamy espresso with milk</p>
+                    <span class="price">$4.75</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Brew & Bean</h2>
+                    <p>We are passionate about serving the finest coffee in town. Our beans are carefully selected and roasted to perfection.</p>
+                    
+                    <h3>Our Specialties:</h3>
+                    <ul class="specialties-list">
+                        <li>Single-origin coffee beans</li>
+                        <li>Artisan brewing methods</li>
+                        <li>Fresh pastries daily</li>
+                        <li>Cozy atmosphere</li>
+                        <li>Expert baristas</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=400&fit=crop" alt="Coffee Beans" class="slide-in">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Table -->
+    <section class="hours-section">
+        <div class="container">
+            <h2>Opening Hours</h2>
+            <div class="table-container">
+                <table class="hours-table">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Opening Time</th>
+                            <th>Closing Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>7:00 AM</td>
+                            <td>6:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>7:00 AM</td>
+                            <td>6:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>7:00 AM</td>
+                            <td>6:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                        <tr>
+                            <td>Thursday</td>
+                            <td>7:00 AM</td>
+                            <td>8:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>7:00 AM</td>
+                            <td>8:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>8:00 AM</td>
+                            <td>8:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>8:00 AM</td>
+                            <td>5:00 PM</td>
+                            <td><span class="status open">Open</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Brew City</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@brewandbean.com</p>
+                    
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    Brew & Bean
+                </div>
+                <p>Artisan coffee crafted with passion.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#order">Order Online</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Brew City</li>
+                    <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> info@brewandbean.com</li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Brew & Bean. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
